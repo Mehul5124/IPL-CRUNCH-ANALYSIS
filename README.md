@@ -1,4 +1,4 @@
-# 🏏 IPL Crunch Analysis: Advanced Tournament Dynamics (2022–2026)
+# 🏏 IPL Crunch Analysis: Advanced Tournament Dynamics (2008–2026)
 
 A comprehensive data analytics pipeline that uncovers the hidden tactical trends behind match outcomes, phase-by-phase run metrics, and elite player benchmarks across recent seasons of the Indian Premier League. Built using Python, Pandas, and professional high-contrast visualization suites.
 
@@ -37,9 +37,9 @@ Before executing analytical queries, a deep audit of the data structure was comp
 ### 2. Match Separation Happens Early (Phase Analysis)
 Instead of matches being won or lost on high-stakes boundary hitting at the back-end of an innings, the dataset reveals that winning teams open up their lethal leads right at the start:
 
-* 🚀 **Powerplay (Overs 0–5):** Winning Teams average **$57.95$ runs** vs. Losing Teams' **$50.76$ runs** (A critical gap of **$+7.19$ runs**).
-* ⚙️ **Middle Overs (Overs 6–14):** Winning Teams average **$80.93$ runs** vs. Losing Teams' **$73.40$ runs** (The largest gap at **$+7.53$ runs**).
-* 💥 **Death Overs (Overs 15–19):** Winning Teams average **$49.92$ runs** vs. Losing Teams' **$45.92$ runs** (The narrowest gap at just **$+4.00$ runs**).
+* **Powerplay (Overs 0–5):** Winning Teams average **$57.95$ runs** vs. Losing Teams' **$50.76$ runs** (A critical gap of **$+7.19$ runs**).
+* **Middle Overs (Overs 6–14):** Winning Teams average **$80.93$ runs** vs. Losing Teams' **$73.40$ runs** (The largest gap at **$+7.53$ runs**).
+* **Death Overs (Overs 15–19):** Winning Teams average **$49.92$ runs** vs. Losing Teams' **$45.92$ runs** (The narrowest gap at just **$+4.00$ runs**).
 
 * **Strategic Takeaway:** Winning teams establish an average total cushion of **$+14.72$ runs** before the death overs even begin. Early and mid-innings consolidation is the true mathematical differentiator of a championship team.
 
